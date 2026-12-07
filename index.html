@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover fresher-friendly jobs and internships.">
+  <title>FirstStep — Jobs for Freshers</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="FirstStep home">
+      <span class="brand-mark">F</span>
+      <span>firststep<span class="brand-dot">.</span></span>
+    </a>
+    <span class="header-note">Your career starts here.</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+      <h1>Find your first<br><span>opportunity.</span></h1>
+      <p class="hero-copy">
+        Explore jobs and internships built for people beginning their careers.
+      </p>
+      <div class="hero-stats">
+        <div>
+          <strong id="job-count">—</strong>
+          <span>opportunities</span>
+        </div>
+        <div>
+          <strong>0–1 yrs</strong>
+          <span>experience</span>
+        </div>
+        <div>
+          <strong>India</strong>
+          <span>and remote</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="jobs-section" aria-labelledby="jobs-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CURATED FOR BEGINNERS</p>
+          <h2 id="jobs-heading">Explore opportunities</h2>
+        </div>
+        <span id="results-count" class="results-count">Loading jobs…</span>
+      </div>
+
+      <div class="filters">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search roles or companies..."
+            aria-label="Search roles or companies"
+          >
+        </label>
+
+        <label class="city-filter">
+          <span class="sr-only">Filter by city</span>
+          <select id="city-filter">
+            <option value="">All locations</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="job-list" class="job-list" aria-live="polite">
+        <p class="loading-message">Finding opportunities for you…</p>
+      </div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <span class="empty-icon">⌕</span>
+        <h3>No matching opportunities</h3>
+        <p>Try another keyword or select a different location.</p>
+        <button id="clear-filters" type="button">Clear filters</button>
+      </div>
+
+      <p class="data-note">
+        Listings are loaded from the supplied job dataset.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#">
+      <span class="brand-mark">F</span>
+      <span>firststep<span class="brand-dot">.</span></span>
+    </a>
+    <p>Small steps. Meaningful beginnings.</p>
+  </footer>
+</body>
+</html>
